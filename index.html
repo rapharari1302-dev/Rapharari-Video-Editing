@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapharari Video Editing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rapharari</h1>
+        <p id="description">Guten Tag, das ist die offizielle Website von Rapharari. Ich schneide Videos und gehe dabei auf eure Wünsche ein.</p>
+        <p><strong>Meine Angebote:</strong></p>
+        <ul>
+            <li>Videos schneiden (gehe auf spezielle Wünsche ein)</li>
+            <li>Intros gestalten (coole Musik, 3D‑Texte usw.)</li>
+        </ul>
+
+        <section class="video-section">
+            <div class="video-title">Beispiel-Video</div>
+            <!-- Ersetze src durch deinen Videolink oder Datei -->
+            <video controls width="800">
+                <source src="Video.mp4" type="video/mp4">
+                Dein Browser unterstützt das Video-Tag nicht.
+            </video>
+        </section>
+
+        <section class="links-section">
+            <h2>Kontakt</h2>
+            <ul class="actions">
+                <li><button class="action-btn" data-type="discord">Discord</button></li>
+                <li><button class="action-btn" data-type="email">E‑Mail</button></li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- Bottom sheet + overlay -->
+    <div id="sheetOverlay" class="sheet-overlay" aria-hidden="true"></div>
+    <div id="bottomSheet" class="bottom-sheet" aria-hidden="true">
+        <div class="sheet-header">
+            <div class="sheet-handle" role="button" aria-label="Ziehe zum Schließen"></div>
+            <button id="sheetClose" class="sheet-close" aria-label="Schließen">✕</button>
+        </div>
+        <div class="sheet-content" id="sheetContent"></div>
+    </div>
+
+    <!-- Fiverr bar -->
+    <div id="fiverrBar" class="fiverr-bar" role="dialog" aria-label="Fiverr Angebot">
+        <div class="fiverr-inner">
+            <div class="fiverr-text">Auftragsanfrage auf Fiverr</div>
+            <a class="fiverr-link" href="https://de.fiverr.com/s/vvXQYK1" target="_blank" rel="noopener">Zum Angebot</a>
+        </div>
+        <button id="fiverrClose" class="fiverr-close" aria-label="Schließen">✕</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
